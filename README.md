@@ -18,3 +18,4 @@ AICT lab tasks (Word, Excel, Snap)
 - Initial repository setup and folder creation (`word`, `Excel`, `Snap`)
 - Uploaded PDF exports for available lab tasks.
 - Added updated PDF copy for revision history.
+Local clone & push verified.
